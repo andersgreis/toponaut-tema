@@ -6,12 +6,10 @@ Author: TopoNaut
 */
 
 :root {
-  --paper: #f4ecda;
+  --paper: #faf8f2;
   --ink: #2a2825;
   --teal: #1f4a4d;
   --gold: #e0a92e;
-  --green-bg: #dfe7d2;
-  --purple: #3a2a5e;
   --peach: #f7ddc6;
   --orange: #e8641c;
   --sidebar: 280px;
@@ -149,15 +147,6 @@ h1, h2, h3 {
   padding: 4rem 0;
 }
 
-.section-green {
-  background: var(--green-bg);
-  color: var(--purple);
-}
-
-.section-green a {
-  color: var(--purple);
-}
-
 .section-peach {
   background: var(--peach);
   color: var(--orange);
@@ -191,11 +180,18 @@ h1, h2, h3 {
   font-size: 0.95rem;
 }
 
+.persona img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;
+}
+
 .post {
   border: 1px solid rgba(42, 40, 37, 0.2);
   padding: 1.5rem;
   margin-bottom: 1.5rem;
-  background: rgba(244, 236, 218, 0.75);
+  background: rgba(250, 248, 242, 0.75);
 }
 
 .post-title {

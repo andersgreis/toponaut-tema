@@ -13,21 +13,23 @@
     <p><a class="btn" href="<?php echo esc_url(home_url('/kontakt/')); ?>">Book en uforpligtende samtale</a></p>
   </section>
 
-  <section class="section section-green">
+  <section class="section">
     <div class="wrap">
-      <h2>Hvem kan få hjælp?</h2>
-      <img class="section-illustration" src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/tredelt-udsigt.png" alt="Tre personer kigger ud over et skitseret konturlandskab">
+      <h2>Hvem hjælper vi</h2>
       <div class="personas">
         <div class="persona">
-          <h3>Kunstneren</h3>
-          <p>Få overblik over din kunstneriske proces fra idé til færdigt værk — og navigér uden om blokeringer.</p>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-1-kunstneren.png" alt="Kunstner set fra ryggen foran et konturlandskab">
+          <h3>Kunstnere</h3>
+          <p>Få overblik over den kunstneriske proces fra idé til færdigt værk — og navigér uden om blokeringer.</p>
         </div>
         <div class="persona">
-          <h3>Den professionelle kreative</h3>
-          <p>Skab struktur i dine kreative projekter, så du kan arbejde målrettet uden at brænde ud.</p>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-2-professionelle-kreative.png" alt="Professionel kreativ set fra ryggen foran et konturlandskab">
+          <h3>Professionelle kreative</h3>
+          <p>Skab struktur i kreative projekter, så du kan arbejde målrettet uden at brænde ud.</p>
         </div>
         <div class="persona">
-          <h3>Lederen</h3>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-3-lederen-af-kreative.png" alt="Leder af kreative set fra ryggen foran et konturlandskab">
+          <h3>Ledere af kreative</h3>
           <p>Styrk dit teams kreative processer med en fælles model for navigation og innovation.</p>
         </div>
       </div>
