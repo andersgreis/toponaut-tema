@@ -1,15 +1,28 @@
 # toponaut-tema
 
-WordPress-tema til **TopoNaut** — bygget ud fra moodboardet (venstre-menu, topografiske baggrunde, skiftende farvepaletter, håndtegnede illustrationer).
+WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
 
-## Hurtig installation i WordPress
-1. Download **`toponaut-v1.7.zip`** fra fil-listen i dette repo (klik på filen → "Download"). Filnavnet indeholder altid versionsnummeret (v1.7, v1.8, ...), så du kan se at du har den nyeste.
-2. Log ind i WordPress-admin på dit domæne.
-3. Gå til **Udseende → Temaer** — aktivér først et andet tema, slet den gamle TopoNaut, så du er sikker på at få den nye udgave med.
-4. **Tilføj nyt → Upload tema** → vælg `toponaut-v1.7.zip` → **Installer nu** → **Aktivér** (WP viser også "version 1.7" på temaet).
-5. Hard refresh siden i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
+## Smutvej 1 — installer/opdater direkte fra GitHub i WordPress (anbefalet)
+1. Installer plugin'et **GitHub Updater** (gratis, af Andy Fragen): i WordPress gå til *Plugins → Tilføj nyt*, søg på "GitHub Updater", installer og aktivér.
+2. Hvis du allerede har TopoNaut via zip: aktivér først et andet tema i *Udseende → Temaer*, og slet den gamle TopoNaut.
+3. Gå til *GitHub Updater → Install Theme* og indsæt: `https://github.com/andersgreis/toponaut-tema` → klik Install → Aktivér temaet.
+4. Fremover: når der kommer en ny version, står der "Opdatering tilgængelig" på temaet — ét klik (eller slå auto-opdatering til under temaet). Ingen download/upload.
+   - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
-## Indhold
-- `toponaut/` — temaets filer (samme indhold som i zip'en)
-- `toponaut-v1.7.zip` — klar til upload i WordPress
-- `toponaut/README.md` — hvordan du retter tekster, farver, menu og billeder bagefter
+## Smutvej 2 — manuel upload af zip
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.7.zip`).
+2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
+3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
+
+## Filstruktur i repoet
+- Temaets filer ligger i roden: `style.css`, `front-page.php`, `assets/`, `brevo-form.html` osv.
+- `releases/` — zip-filer klar til manuel upload (versionsnummer i filnavnet)
+
+## Efter installation (gælder begge smutveje)
+- Webstedstitel (det store ord på forsiden) og tagline: *Indstillinger → Generelt*
+- Menu i venstre side (i bunden på mobil): *Udseende → Menuer*
+- Statisk forside: *Indstillinger → Læsning*
+- Booking-formularen ligger som sektion nederst på forsiden (`#booking`); koden ligger i `brevo-form.html`
+- "Procesfaglighed"-siden aktiveres ved at oprette en side med titlen Procesfaglighed
+- Farver ligger som variabler øverst i `style.css` (--paper, --ink, --teal, --gold)
+- Skrifttyper: Google Fonts (Anton + Inter) via `functions.php`
