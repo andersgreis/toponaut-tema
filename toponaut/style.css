@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.4
+Version: 1.5
 Author: TopoNaut
 */
 
@@ -10,8 +10,6 @@ Author: TopoNaut
   --ink: #2a2825;
   --teal: #1f4a4d;
   --gold: #e0a92e;
-  --peach: #f7ddc6;
-  --orange: #e8641c;
   --sidebar: 280px;
 }
 
@@ -158,23 +156,6 @@ html.js body.forside .site-logo.scrolled {
   padding: 4rem 0;
 }
 
-.section-peach {
-  background: var(--peach);
-  color: var(--orange);
-}
-
-.section-peach .btn {
-  background: var(--orange);
-  color: var(--peach);
-}
-
-.section-illustration {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin: 2rem 0;
-}
-
 .personas {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -182,8 +163,14 @@ html.js body.forside .site-logo.scrolled {
   margin-top: 2rem;
 }
 
+.persona {
+  display: flex;
+  flex-direction: column;
+}
+
 .persona h3 {
-  margin-bottom: 0.25rem;
+  margin: 0 0 0.75rem;
+  font-size: 1.6rem;
 }
 
 .persona p {
@@ -196,6 +183,20 @@ html.js body.forside .site-logo.scrolled {
   height: auto;
   display: block;
   margin-bottom: 1rem;
+}
+
+.map-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.map-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(42, 40, 37, 0.15);
 }
 
 .post {
@@ -216,9 +217,9 @@ html.js body.forside .site-logo.scrolled {
 
 .site-footer {
   margin-top: auto;
-  background: var(--teal) url("assets/topo-baggrund-moerk.svg") no-repeat center center;
-  background-size: cover;
-  color: var(--paper);
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 1px solid rgba(42, 40, 37, 0.15);
   padding: 3rem 0;
 }
 
@@ -242,6 +243,13 @@ html.js body.forside .site-logo.scrolled {
 
   .personas {
     grid-template-columns: 1fr;
+  }
+
+  .persona img {
+    order: -1;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 0.75rem;
   }
 
   .hero {

@@ -19,6 +19,11 @@
 - Temaet viser automatisk Brevo-bookingformularen på den side (skabelonerne `page-booking.php` + `brevo-form.html`).
 - Tilføj "Booking" til menuen under *Udseende → Menuer*.
 
+## Procesfaglighed-side
+- Opret en side der hedder **Procesfaglighed** (slug bliver automatisk `procesfaglighed`).
+- Temaet viser automatisk en kort forklaring af begrebet procesfaglighed + dine kort (`assets/map-*.jpg`) via skabelonen `page-procesfaglighed.php`.
+- Tilføj "Procesfaglighed" til menuen under *Udseende → Menuer*.
+
 ## Baggrund
 - Hele sitet bruger `assets/topo-bg.png` (dit billede `web_topo_bg_faded1.png` — topografiske streger på hvid) som baggrund. Billedet følger nu med i temaet lokalt, så det ikke afhænger af en ekstern URL. Se `style.css` (`--paper` er ren hvid `#ffffff` som fallback).
 
