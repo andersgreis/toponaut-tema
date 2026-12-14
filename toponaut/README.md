@@ -20,7 +20,7 @@
 - Tilføj "Booking" til menuen under *Udseende → Menuer*.
 
 ## Baggrund
-- Hele sitet bruger dit billede `web_topo_bg_faded1.png` (topografiske streger på hvid) som baggrund, hentet direkte fra WP-mediearkivet: `https://toponaut.dk/wp-content/uploads/2026/11/web_topo_bg_faded1.png` — se `style.css` (variablen `--paper` er nu ren hvid `#ffffff` som fallback).
+- Hele sitet bruger `assets/topo-bg.png` (dit billede `web_topo_bg_faded1.png` — topografiske streger på hvid) som baggrund. Billedet følger nu med i temaet lokalt, så det ikke afhænger af en ekstern URL. Se `style.css` (`--paper` er ren hvid `#ffffff` som fallback).
 
 ## Filer i temaet
 - `style.css` — alle farver og layout (se CSS-variablerne øverst: --paper, --ink, --teal, --gold ...)
