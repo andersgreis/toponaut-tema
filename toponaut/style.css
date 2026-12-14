@@ -6,7 +6,7 @@ Author: TopoNaut
 */
 
 :root {
-  --paper: #faf8f2;
+  --paper: #ffffff;
   --ink: #2a2825;
   --teal: #1f4a4d;
   --gold: #e0a92e;
@@ -27,7 +27,7 @@ body {
   margin: 0;
   font-family: "Inter", Arial, sans-serif;
   color: var(--ink);
-  background: var(--paper) url("assets/baggrund-tekstur.png") no-repeat center center fixed;
+  background: var(--paper) url("https://toponaut.dk/wp-content/uploads/2026/11/web_topo_bg_faded1.png") no-repeat center center fixed;
   background-size: cover;
   line-height: 1.6;
 }
@@ -54,7 +54,7 @@ h1, h2, h3 {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  background: rgba(250, 248, 242, 0.82);
+  background: rgba(255, 255, 255, 0.82);
   z-index: 10;
 }
 
@@ -202,7 +202,7 @@ html.js body.forside .site-logo.scrolled {
   border: 1px solid rgba(42, 40, 37, 0.2);
   padding: 1.5rem;
   margin-bottom: 1.5rem;
-  background: rgba(250, 248, 242, 0.75);
+  background: rgba(255, 255, 255, 0.75);
 }
 
 .post-title {

@@ -12,7 +12,15 @@
 - **Underteksten på forsiden** = tagline: *Indstillinger → Generelt → Tagline*.
 - **Forsideteksten**: opret en side der hedder "Forside", skriv teksten, og sæt den som statisk forside under *Indstillinger → Læsning*.
 - **Menuen i venstre side**: *Udseende → Menuer* → tilføj dine sider til "Hovedmenu".
-- **CTA-knapperne** linker til `/kontakt/` — opret en side der hedder "Kontakt".
+- **CTA-knapperne** linker til `/booking/` — se næste punkt.
+
+## Booking-side med formular
+- Opret en side der hedder **Booking** (WordPress laver automatisk slug'et `booking`).
+- Temaet viser automatisk Brevo-bookingformularen på den side (skabelonerne `page-booking.php` + `brevo-form.html`).
+- Tilføj "Booking" til menuen under *Udseende → Menuer*.
+
+## Baggrund
+- Hele sitet bruger dit billede `web_topo_bg_faded1.png` (topografiske streger på hvid) som baggrund, hentet direkte fra WP-mediearkivet: `https://toponaut.dk/wp-content/uploads/2026/11/web_topo_bg_faded1.png` — se `style.css` (variablen `--paper` er nu ren hvid `#ffffff` som fallback).
 
 ## Filer i temaet
 - `style.css` — alle farver og layout (se CSS-variablerne øverst: --paper, --ink, --teal, --gold ...)

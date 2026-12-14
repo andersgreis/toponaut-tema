@@ -10,7 +10,7 @@
         <p>Velkommen. Her kan du kortlægge din kreative proces og navigere videre — uden at gå i stå.</p>
       <?php endif; ?>
     <?php endwhile; ?>
-    <p><a class="btn" href="<?php echo esc_url(home_url('/kontakt/')); ?>">Book en uforpligtende samtale</a></p>
+    <p><a class="btn" href="<?php echo esc_url(home_url('/booking/')); ?>">Book en uforpligtende samtale</a></p>
   </section>
 
   <section class="section">
@@ -41,7 +41,7 @@
       <h2>Klar til at kortlægge dit landskab?</h2>
       <img class="section-illustration" src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/tre-vandrere.png" alt="Tre vandrere på toppen af et konturlandskab">
       <p>Vi bruger topografi og navigation som metafor for den kreative proces. Sammen kortlægger vi, hvor du er — og hvilken vej der fører videre.</p>
-      <p><a class="btn" href="<?php echo esc_url(home_url('/kontakt/')); ?>">Book en samtale</a></p>
+      <p><a class="btn" href="<?php echo esc_url(home_url('/booking/')); ?>">Book en samtale</a></p>
     </div>
   </section>
 
