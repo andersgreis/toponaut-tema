@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.7
+Version: 1.8
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 */
@@ -47,12 +47,12 @@ h1 {
 }
 
 h2 {
-  font-family: "Inter", Arial, sans-serif;
-  font-weight: 600;
+  font-family: "Anton", "Arial Narrow", sans-serif;
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
-  font-size: 2.2rem;
-  margin-bottom: 1.25rem;
+  letter-spacing: 0.01em;
+  font-size: 2.6rem;
+  margin-bottom: 1.5rem;
 }
 
 h3 {
@@ -74,7 +74,7 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.65);
   z-index: 10;
 }
 
@@ -196,6 +196,7 @@ html.js body.forside .site-logo.scrolled {
 .persona h3 {
   margin: 0 0 0.75rem;
   font-size: 1.6rem;
+  text-align: center;
 }
 
 .persona p {
@@ -253,6 +254,26 @@ html.js body.forside .site-logo.scrolled {
 
 .map-gallery figure:hover figcaption {
   opacity: 1;
+}
+
+.kontakt-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.25rem;
+}
+
+.kontakt-form input,
+.kontakt-form textarea {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid rgba(42, 40, 37, 0.3);
+  background: rgba(255, 255, 255, 0.7);
+  font: inherit;
+  margin-bottom: 1rem;
 }
 
 .sib-form {
