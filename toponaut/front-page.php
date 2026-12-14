@@ -45,11 +45,22 @@
       <p>Øget procesfaglighed giver et sprog for processen, styrker handlekraften og gør arbejdslivet mere bæredygtigt.</p>
       <p>Vi bruger topografi og navigation som metafor: sammen kortlægger vi, hvor du er — og hvilken vej der fører videre.</p>
       <div class="map-gallery">
-        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
-        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
-        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over Mississippi River Meander Belt">
-        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-5.jpg" alt="Topografisk kort over Saint Louis-området">
-        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+        <figure>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
+          <figcaption>Kortlægning</figcaption>
+        </figure>
+        <figure>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
+          <figcaption>Landskab</figcaption>
+        </figure>
+        <figure>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-5.jpg" alt="Topografisk kort over Saint Louis-området">
+          <figcaption>Topografi</figcaption>
+        </figure>
+        <figure>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+          <figcaption>Konturer</figcaption>
+        </figure>
       </div>
     </div>
   </section>
