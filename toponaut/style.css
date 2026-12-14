@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.5
+Version: 1.6
 Author: TopoNaut
 */
 
@@ -10,11 +10,15 @@ Author: TopoNaut
   --ink: #2a2825;
   --teal: #1f4a4d;
   --gold: #e0a92e;
-  --sidebar: 280px;
+  --sidebar: 224px;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 ::selection {
@@ -34,11 +38,18 @@ a {
   color: var(--teal);
 }
 
-h1, h2, h3 {
+h1 {
   font-family: "Anton", "Arial Narrow", sans-serif;
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.01em;
+}
+
+h2, h3 {
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 .site-sidebar {
@@ -94,9 +105,10 @@ html.js body.forside .site-logo.scrolled {
 .site-nav a {
   color: var(--ink);
   text-decoration: none;
-  font-family: "Anton", "Arial Narrow", sans-serif;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 600;
   text-transform: uppercase;
-  font-size: 1.05rem;
+  font-size: 1rem;
   letter-spacing: 0.03em;
 }
 
@@ -143,7 +155,8 @@ html.js body.forside .site-logo.scrolled {
   color: var(--paper);
   padding: 0.9rem 1.8rem;
   text-decoration: none;
-  font-family: "Anton", "Arial Narrow", sans-serif;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -224,20 +237,27 @@ html.js body.forside .site-logo.scrolled {
 }
 
 @media (max-width: 860px) {
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+
   .site-sidebar {
     position: static;
+    order: 2;
     width: 100%;
     border-right: none;
-    border-bottom: 1px solid rgba(42, 40, 37, 0.15);
+    border-bottom: none;
+    border-top: 1px solid rgba(42, 40, 37, 0.15);
   }
 
   .site-nav ul {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 1rem;
+    flex-direction: column;
+    gap: 0.6rem;
   }
 
   .site-main {
+    order: 1;
     margin-left: 0;
   }
 

@@ -10,7 +10,7 @@
         <p>Velkommen. Her kan du kortlægge din kreative proces og navigere videre — uden at gå i stå.</p>
       <?php endif; ?>
     <?php endwhile; ?>
-    <p><a class="btn" href="<?php echo esc_url(home_url('/booking/')); ?>">Book en uforpligtende samtale</a></p>
+    <p><a class="btn" href="#booking">Book en samtale</a></p>
   </section>
 
   <section class="section">
@@ -18,7 +18,7 @@
       <h2>Hvem hjælper vi</h2>
       <div class="personas">
         <div class="persona">
-          <h3>Kunstnere</h3>
+          <h3>Kunstnere og grupper</h3>
           <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-1-kunstneren.png" alt="Kunstner set fra ryggen foran et konturlandskab">
           <p>Få overblik over den kunstneriske proces fra idé til færdigt værk — og navigér uden om blokeringer.</p>
         </div>
@@ -33,6 +33,30 @@
           <p>Styrk dit teams kreative processer med en fælles model for navigation og innovation.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Procesfaglighed</h2>
+      <h3>Hvad er procesfaglighed?</h3>
+      <p>Procesfaglighed er den del af de kunstneriske fagligheder, der ligger <em>over og mellem</em> de konkrete håndværksmæssige færdigheder — den ofte usynlige del af det kunstneriske arbejde.</p>
+      <p>Det er evnen til at arbejde med <strong>intention, intuition, innovation</strong> og de mange valg, der udgør vejen fra inspiration til færdigt værk. Det handler om tvivl, valg og blokeringer — og om at udforske, lytte og følge strømmen.</p>
+      <p>Øget procesfaglighed giver et sprog for processen, styrker handlekraften og gør arbejdslivet mere bæredygtigt.</p>
+      <p>Vi bruger topografi og navigation som metafor: sammen kortlægger vi, hvor du er — og hvilken vej der fører videre.</p>
+      <div class="map-gallery">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over Mississippi River Meander Belt">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-5.jpg" alt="Topografisk kort over Saint Louis-området">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="wrap">
+      <?php include get_template_directory() . '/brevo-form.html'; ?>
     </div>
   </section>
 

@@ -14,10 +14,10 @@
 - **Menuen i venstre side**: *Udseende → Menuer* → tilføj dine sider til "Hovedmenu".
 - **CTA-knapperne** linker til `/booking/` — se næste punkt.
 
-## Booking-side med formular
-- Opret en side der hedder **Booking** (WordPress laver automatisk slug'et `booking`).
-- Temaet viser automatisk Brevo-bookingformularen på den side (skabelonerne `page-booking.php` + `brevo-form.html`).
-- Tilføj "Booking" til menuen under *Udseende → Menuer*.
+## Booking-sektion på forsiden
+- Brevo-bookingformularen ligger nu som en sektion nederst på forsiden med id `#booking` (formularens kode ligger i `brevo-form.html`).
+- CTA-knappen "Book en samtale" hopper blødt ned til sektionen.
+- Skabelonen `page-booking.php` findes stadig, hvis du også vil kunne linke til en separat Booking-side.
 
 ## Procesfaglighed-side
 - Opret en side der hedder **Procesfaglighed** (slug bliver automatisk `procesfaglighed`).
