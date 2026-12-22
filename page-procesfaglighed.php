@@ -19,23 +19,34 @@ get_header();
       <p>Øget procesfaglighed giver et sprog for processen, styrker handlekraften og gør arbejdslivet mere bæredygtigt.</p>
       <p>Vi bruger topografi og navigation som metafor: sammen kortlægger vi, hvor du er — og hvilken vej der fører videre.</p>
 
-      <div class="map-gallery">
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
-          <figcaption>Kortlægning</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
-          <figcaption>Landskab</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-5.jpg" alt="Topografisk kort over Saint Louis-området">
-          <figcaption>Topografi</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
-          <figcaption>Konturer</figcaption>
-        </figure>
+      <div class="duo">
+        <div class="duo-row">
+          <div class="duo-text">
+            <p>Procesfaglighed er evnen til at navigere i det kreative maskinrum — evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
+            <figcaption>Gnistning</figcaption>
+          </figure>
+        </div>
+        <div class="duo-row flip">
+          <div class="duo-text">
+            <p>At kende sine egne mønstre og skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-2.jpg" alt="Håndtegnet kort over et landskab">
+            <figcaption>Intention og vision</figcaption>
+          </figure>
+        </div>
+        <div class="duo-row">
+          <div class="duo-text">
+            <p>Sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+            <figcaption>Kortlægning</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </div>

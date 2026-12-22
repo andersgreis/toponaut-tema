@@ -49,30 +49,38 @@
       else :
       ?>
       <h2>Procesfaglighed</h2>
-      <h3>Hvad er procesfaglighed?</h3>
-      <p>Procesfaglighed er den del af de kunstneriske fagligheder, der ligger <em>over og mellem</em> de konkrete håndværksmæssige færdigheder — den ofte usynlige del af det kunstneriske arbejde.</p>
-      <p>Det er evnen til at arbejde med <strong>intention, intuition, innovation</strong> og de mange valg, der udgør vejen fra inspiration til færdigt værk. Det handler om tvivl, valg og blokeringer — og om at udforske, lytte og følge strømmen.</p>
-      <p>Øget procesfaglighed giver et sprog for processen, styrker handlekraften og gør arbejdslivet mere bæredygtigt.</p>
-      <p>Vi bruger topografi og navigation som metafor: sammen kortlægger vi, hvor du er — og hvilken vej der fører videre.</p>
-      <?php endif; ?>
-      <div class="map-gallery">
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
-          <figcaption>Kortlægning</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
-          <figcaption>Landskab</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-5.jpg" alt="Topografisk kort over Saint Louis-området">
-          <figcaption>Topografi</figcaption>
-        </figure>
-        <figure>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
-          <figcaption>Konturer</figcaption>
-        </figure>
+      <h3>Kunsten fødes af en proces — og processen er også kunst</h3>
+      <p>De fleste samtaler om kunst handler om materialer og håndværk — sjældent om det, der ligger før: processen. <strong>Procesfaglighed er evnen til at navigere i det kreative maskinrum</strong>: den ofte usynlige del af det kunstneriske arbejde, der ligger mellem den indledende impuls og det færdige værk.</p>
+      <div class="duo">
+        <div class="duo-row">
+          <div class="duo-text">
+            <p>Det handler ikke om teknik, men om det fælles grundstof, alle kreative deler: evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer. At kende sine egne mønstre — og skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
+            <figcaption>Gnistning</figcaption>
+          </figure>
+        </div>
+        <div class="duo-row flip">
+          <div class="duo-text">
+            <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-2.jpg" alt="Håndtegnet kort over et landskab">
+            <figcaption>Intention og vision</figcaption>
+          </figure>
+        </div>
+        <div class="duo-row">
+          <div class="duo-text">
+            <p>Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+            <figcaption>Kortlægning</figcaption>
+          </figure>
+        </div>
       </div>
+      <?php endif; ?>
     </div>
   </section>
 
