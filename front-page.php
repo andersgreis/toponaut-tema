@@ -83,7 +83,7 @@
             <figcaption>Gnistning</figcaption>
           </figure>
         </div>
-        <div class="duo-row flip">
+        <div class="duo-row flip duo-hide-mobile">
           <?php if (!$pf_page) : ?>
           <div class="duo-text">
             <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt. Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
@@ -104,11 +104,17 @@
       <p class="section-sub">Hør fra kunstnere, der har samarbejdet med TopoNaut</p>
       <div class="video-grid">
         <figure class="video-card">
-          <iframe src="https://www.youtube.com/embed/V9OLJkTNAXQ?autoplay=1&mute=1&loop=1&playlist=V9OLJkTNAXQ&rel=0" title="Kunstmaler Anders Breiner fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/V9OLJkTNAXQ?autoplay=1&mute=1&loop=1&playlist=V9OLJkTNAXQ&rel=0&modestbranding=1" title="Kunstmaler Anders Breiner fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            <button class="video-play" type="button" aria-label="Afspil video">&#9654;</button>
+          </div>
           <figcaption>Kunstmaler Anders Breiner</figcaption>
         </figure>
         <figure class="video-card">
-          <iframe src="https://www.youtube.com/embed/1p6EnrWkwxo?autoplay=1&mute=1&loop=1&playlist=1p6EnrWkwxo&rel=0" title="Musiker Johannes Gissel fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/1p6EnrWkwxo?autoplay=1&mute=1&loop=1&playlist=1p6EnrWkwxo&rel=0&modestbranding=1" title="Musiker Johannes Gissel fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            <button class="video-play" type="button" aria-label="Afspil video">&#9654;</button>
+          </div>
           <figcaption>Musiker Johannes Gissel</figcaption>
         </figure>
       </div>

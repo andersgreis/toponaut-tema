@@ -15,3 +15,13 @@ function toponautScroll() {
 window.addEventListener('scroll', toponautScroll, { passive: true });
 window.addEventListener('resize', toponautScroll);
 toponautScroll();
+
+document.querySelectorAll('.video-play').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var wrap = btn.closest('.video-wrap');
+    if (wrap) {
+      wrap.classList.add('playing');
+    }
+    btn.style.display = 'none';
+  });
+});

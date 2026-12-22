@@ -29,7 +29,7 @@ get_header();
             <figcaption>Gnistning</figcaption>
           </figure>
         </div>
-        <div class="duo-row flip">
+        <div class="duo-row flip duo-hide-mobile">
           <div class="duo-text">
             <p>Sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
           </div>
