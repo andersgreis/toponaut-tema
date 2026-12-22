@@ -39,39 +39,48 @@
   <section class="section" id="procesfaglighed">
     <div class="wrap">
       <?php
-      $pf = new WP_Query(array('post_type' => 'page', 'pagename' => 'procesfaglighed'));
-      if ($pf->have_posts()) :
-        while ($pf->have_posts()) : $pf->the_post();
-          the_title('<h2>', '</h2>');
-          the_content();
-        endwhile;
+      $pf_page = null;
+      $pf_q = new WP_Query(array('post_type' => 'page', 'pagename' => 'procesfaglighed', 'posts_per_page' => 1));
+      if ($pf_q->have_posts()) {
+        $pf_q->the_post();
+        if (trim(strip_tags(get_the_content())) !== '') {
+          $pf_page = get_post();
+        }
         wp_reset_postdata();
+      }
+      if ($pf_page) :
+        echo '<h2>' . esc_html($pf_page->post_title) . '</h2>';
+        echo apply_filters('the_content', $pf_page->post_content);
       else :
       ?>
       <h2>Procesfaglighed</h2>
       <h3>Kunsten fødes af en proces — og processen er også kunst</h3>
       <p>De fleste samtaler om kunst handler om materialer og håndværk — sjældent om det, der ligger før: processen. <strong>Procesfaglighed er evnen til at navigere i det kreative maskinrum</strong>: den ofte usynlige del af det kunstneriske arbejde, der ligger mellem den indledende impuls og det færdige værk.</p>
+      <?php endif; ?>
       <div class="duo">
         <div class="duo-row">
+          <?php if (!$pf_page) : ?>
           <div class="duo-text">
             <p>Det handler ikke om teknik, men om det fælles grundstof, alle kreative deler: evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer. At kende sine egne mønstre — og skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
           </div>
+          <?php endif; ?>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
             <figcaption>Gnistning</figcaption>
           </figure>
         </div>
         <div class="duo-row flip">
+          <?php if (!$pf_page) : ?>
           <div class="duo-text">
             <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt. Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
           </div>
+          <?php endif; ?>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over et område">
             <figcaption>Kortlægning</figcaption>
           </figure>
         </div>
       </div>
-      <?php endif; ?>
     </div>
   </section>
 

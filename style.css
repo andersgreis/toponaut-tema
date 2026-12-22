@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.9
+Version: 1.10
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -88,15 +88,17 @@ h3 {
   line-height: 1;
 }
 
-html.js body.forside .site-logo {
-  opacity: 0;
-  transform: translateY(-6px);
-  transition: opacity 0.4s ease, transform 0.4s ease;
-}
+@media (min-width: 861px) {
+  html.js body.forside .site-logo {
+    opacity: 0;
+    transform: translateY(-6px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
 
-html.js body.forside .site-logo.scrolled {
-  opacity: 1;
-  transform: none;
+  html.js body.forside .site-logo.scrolled {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .site-tagline {
@@ -224,23 +226,31 @@ html.js body.forside .site-logo.scrolled {
 .duo-row {
   display: grid;
   grid-template-columns: 3fr 2fr;
-  grid-template-areas: "text img";
   gap: 2.5rem;
   align-items: center;
 }
 
 .duo-row.flip {
   grid-template-columns: 2fr 3fr;
-  grid-template-areas: "img text";
 }
 
 .duo-text {
-  grid-area: text;
+  grid-column: 1;
+  grid-row: 1;
 }
 
 .duo-fig {
-  grid-area: img;
+  grid-column: 2;
+  grid-row: 1;
   margin: 0;
+}
+
+.duo-row.flip .duo-text {
+  grid-column: 2;
+}
+
+.duo-row.flip .duo-fig {
+  grid-column: 1;
 }
 
 .duo-fig img {
@@ -321,28 +331,69 @@ html.js body.forside .site-logo.scrolled {
 }
 
 @media (max-width: 860px) {
-  body {
-    display: flex;
-    flex-direction: column;
-  }
-
   .site-sidebar {
-    position: static;
-    order: 2;
+    position: fixed;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
     width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.6rem 1rem;
     border-right: none;
     border-bottom: none;
     border-top: 1px solid rgba(42, 40, 37, 0.15);
   }
 
+  .site-logo {
+    font-size: 1.2rem;
+  }
+
+  .site-tagline {
+    display: none;
+  }
+
+  .site-nav {
+    margin-left: auto;
+  }
+
   .site-nav ul {
-    flex-direction: column;
-    gap: 0.6rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.9rem;
+  }
+
+  .site-nav a {
+    font-size: 0.85rem;
   }
 
   .site-main {
-    order: 1;
     margin-left: 0;
+    padding-bottom: 72px;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  .hero-word {
+    font-size: clamp(3rem, 14vw, 5rem);
+  }
+
+  .hero-claim {
+    font-size: 1.1rem;
+  }
+
+  .persona h3 {
+    font-size: 1.25rem;
   }
 
   .personas {
@@ -359,8 +410,19 @@ html.js body.forside .site-logo.scrolled {
   .duo-row,
   .duo-row.flip {
     grid-template-columns: 1fr;
-    grid-template-areas: "text" "img";
     gap: 1.25rem;
+  }
+
+  .duo-text,
+  .duo-row.flip .duo-text {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .duo-fig,
+  .duo-row.flip .duo-fig {
+    grid-column: 1;
+    grid-row: 2;
   }
 
   .duo {
