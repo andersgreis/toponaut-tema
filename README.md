@@ -10,7 +10,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
    - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
 ## Smutvej 2 — manuel upload af zip
-1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.11.zip`).
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.12.zip`).
 2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
 3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
 
