@@ -10,7 +10,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
    - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
 ## Smutvej 2 — manuel upload af zip
-1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.10.zip`).
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.11.zip`).
 2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
 3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
 
@@ -33,3 +33,8 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
   - Kontakt → `/#kontakt`
 - **Procesfaglighed-teksten redigeres i WP**: opret en side med titlen **Procesfaglighed** — sektionen på forsiden henter automatisk teksten fra den side (*Sider → Procesfaglighed → rediger*)
 - **Kontakt-sektionen** (`#kontakt`) på forsiden sender beskeder via WP-mail til anders@toponaut.dk OG anders@kunstnercoaching.dk. Hvis mails ikke når frem, installer plugin'et **WP Mail SMTP**
+
+## Nye sektioner (v1.11)
+- Sektionerne skifter nu mellem to halvtransparente nuancer (`.tone-a` hvid 42%, `.tone-b` tyrkis 6%) — baggrundsbilledet skinner igennem.
+- **Samarbejdspartnere** (`#samarbejdspartnere`): logoer i `assets/logo-*.png`, alle samme højde (44px desktop / 36px mobil), gråtonede og diskret. Udskift ved at lægge nye filer i `assets/`.
+- **Vidnesbyrd** (`#vidnesbyrd`): to YouTube-videoer med autoplay uden lyd (`mute=1&autoplay=1&loop=1`). Skift video-ID i `front-page.php` (`youtube.com/embed/<ID>`). Skriftlige vidnesbyrd kan senere lægges i `.quotes`-containeren.

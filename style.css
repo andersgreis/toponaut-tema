@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.10
+Version: 1.11
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -268,6 +268,83 @@ h3 {
   color: rgba(42, 40, 37, 0.6);
 }
 
+.tone-a {
+  background: rgba(255, 255, 255, 0.42);
+}
+
+.tone-b {
+  background: rgba(31, 74, 77, 0.06);
+}
+
+.logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.logo-grid img {
+  height: 44px;
+  width: auto;
+  filter: grayscale(1);
+  opacity: 0.7;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.logo-grid img:hover {
+  filter: none;
+  opacity: 1;
+}
+
+.section-sub {
+  font-size: 1.05rem;
+  color: rgba(42, 40, 37, 0.7);
+  margin-top: -0.75rem;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.video-card {
+  margin: 0;
+}
+
+.video-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 12px;
+  display: block;
+}
+
+.video-card figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(42, 40, 37, 0.6);
+}
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.quotes blockquote {
+  margin: 0;
+  padding: 1.25rem;
+  border-left: 3px solid var(--teal);
+  background: rgba(255, 255, 255, 0.5);
+}
+
 .booking-grid {
   display: grid;
   grid-template-columns: 2fr 3fr;
@@ -432,6 +509,18 @@ h3 {
   .booking-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .logo-grid {
+    gap: 1.5rem;
+  }
+
+  .logo-grid img {
+    height: 36px;
   }
 
   .hero {

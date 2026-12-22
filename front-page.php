@@ -13,7 +13,7 @@
     <p><a class="btn" href="#booking">Book en samtale</a></p>
   </section>
 
-  <section class="section">
+  <section class="section tone-a">
     <div class="wrap">
       <h2>Hvem hjælper vi</h2>
       <div class="personas">
@@ -36,7 +36,21 @@
     </div>
   </section>
 
-  <section class="section" id="procesfaglighed">
+  <section class="section tone-b" id="samarbejdspartnere">
+    <div class="wrap">
+      <h2>Samarbejdspartnere</h2>
+      <div class="logo-grid">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-3.png" alt="Samarbejdspartner">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-4.png" alt="Samarbejdspartner">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-5.png" alt="Samarbejdspartner">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-6.png" alt="Samarbejdspartner">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-7.png" alt="Samarbejdspartner">
+        <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-8.png" alt="Samarbejdspartner">
+      </div>
+    </div>
+  </section>
+
+  <section class="section tone-a" id="procesfaglighed">
     <div class="wrap">
       <?php
       $pf_page = null;
@@ -84,7 +98,25 @@
     </div>
   </section>
 
-  <section class="section" id="booking">
+  <section class="section tone-b" id="vidnesbyrd">
+    <div class="wrap">
+      <h2>Vidnesbyrd</h2>
+      <p class="section-sub">Hør fra kunstnere, der har samarbejdet med TopoNaut</p>
+      <div class="video-grid">
+        <figure class="video-card">
+          <iframe src="https://www.youtube.com/embed/V9OLJkTNAXQ?autoplay=1&mute=1&loop=1&playlist=V9OLJkTNAXQ&rel=0" title="Kunstmaler Anders Breiner fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>Kunstmaler Anders Breiner</figcaption>
+        </figure>
+        <figure class="video-card">
+          <iframe src="https://www.youtube.com/embed/1p6EnrWkwxo?autoplay=1&mute=1&loop=1&playlist=1p6EnrWkwxo&rel=0" title="Musiker Johannes Gissel fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>Musiker Johannes Gissel</figcaption>
+        </figure>
+      </div>
+      <div class="quotes" id="vidnesbyrd-tekster"></div>
+    </div>
+  </section>
+
+  <section class="section tone-a" id="booking">
     <div class="wrap">
       <h2>Book en afklaringssamtale</h2>
       <div class="booking-grid">
@@ -101,7 +133,7 @@
     </div>
   </section>
 
-  <section class="section" id="kontakt">
+  <section class="section tone-b" id="kontakt">
     <div class="wrap">
       <h2>Kontakt</h2>
       <p>Skriv en besked her — så vender jeg tilbage hurtigst muligt.</p>
