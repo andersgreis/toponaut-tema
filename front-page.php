@@ -57,25 +57,16 @@
             <p>Det handler ikke om teknik, men om det fælles grundstof, alle kreative deler: evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer. At kende sine egne mønstre — og skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
           </div>
           <figure class="duo-fig">
-            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-1.jpg" alt="Håndtegnet kort med konturer og stednavne">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
             <figcaption>Gnistning</figcaption>
           </figure>
         </div>
         <div class="duo-row flip">
           <div class="duo-text">
-            <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt.</p>
+            <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt. Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
           </div>
           <figure class="duo-fig">
-            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-2.jpg" alt="Håndtegnet kort over et landskab">
-            <figcaption>Intention og vision</figcaption>
-          </figure>
-        </div>
-        <div class="duo-row">
-          <div class="duo-text">
-            <p>Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces — og hvilken vej der fører videre.</p>
-          </div>
-          <figure class="duo-fig">
-            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-6.png" alt="Håndfarvet topografisk kort med konturlinjer">
+            <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over et område">
             <figcaption>Kortlægning</figcaption>
           </figure>
         </div>
@@ -86,7 +77,18 @@
 
   <section class="section" id="booking">
     <div class="wrap">
-      <?php include get_template_directory() . '/brevo-form.html'; ?>
+      <h2>Book en afklaringssamtale</h2>
+      <div class="booking-grid">
+        <div class="booking-text">
+          <p><strong>En afklarende samtale er en mulighed for, at vi sammen kan undersøge et muligt samarbejde.</strong></p>
+          <p>Vi sporer os ind på hinanden og på, hvad der udfordrer din kreativitet, dit kreative arbejdsliv eller hvordan du har det med det, du laver.</p>
+          <p>Samtalen kan også bruges til at undersøge, om der er basis for, at vi samarbejder om et konkret projekt eller en ydelse.</p>
+          <p>Samtalen er gratis, og du er ikke forpligtet til at indgå et samarbejde efter samtalen.</p>
+        </div>
+        <div class="booking-form">
+          <?php include get_template_directory() . '/brevo-form.html'; ?>
+        </div>
+      </div>
     </div>
   </section>
 

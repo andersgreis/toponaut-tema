@@ -144,11 +144,12 @@ html.js body.forside .site-logo.scrolled {
 
 .hero {
   padding: 6rem 2rem 4rem;
-  max-width: 1100px;
+  max-width: 880px;
+  margin: 0 auto;
 }
 
 .hero-word {
-  font-size: clamp(4rem, 15vw, 13rem);
+  font-size: clamp(3.5rem, 12vw, 10rem);
   line-height: 0.9;
   margin: 0;
   color: var(--ink);
@@ -257,6 +258,14 @@ html.js body.forside .site-logo.scrolled {
   color: rgba(42, 40, 37, 0.6);
 }
 
+.booking-grid {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
 .kontakt-form label {
   display: block;
   font-weight: 600;
@@ -356,6 +365,11 @@ html.js body.forside .site-logo.scrolled {
 
   .duo {
     gap: 2.5rem;
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
   .hero {
