@@ -7,7 +7,13 @@
 </head>
 <body <?php body_class(); ?>>
   <aside class="site-sidebar">
-    <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>"><?php bloginfo('name'); ?></a>
+    <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>"><?php
+      $toponaut_letters = '';
+      foreach (str_split(get_bloginfo('name')) as $toponaut_ch) {
+        $toponaut_letters .= '<span>' . esc_html($toponaut_ch) . '</span>';
+      }
+      echo $toponaut_letters;
+    ?></a>
     <p class="site-tagline"><?php bloginfo('description'); ?></p>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
     <nav class="site-nav" id="site-nav">
