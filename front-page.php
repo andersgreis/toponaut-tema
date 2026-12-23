@@ -38,7 +38,7 @@
 
   <section class="section tone-b" id="samarbejdspartnere">
     <div class="wrap">
-      <h2>Samarbejdspartnere</h2>
+      <h2>Samarbejds-partnere</h2>
       <div class="logo-grid">
         <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-3.png" alt="Samarbejdspartner">
         <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-4.png" alt="Samarbejdspartner">
@@ -80,7 +80,6 @@
           <?php endif; ?>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
-            <figcaption>Gnistning</figcaption>
           </figure>
         </div>
         <div class="duo-row flip duo-hide-mobile">
@@ -91,7 +90,6 @@
           <?php endif; ?>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over et område">
-            <figcaption>Kortlægning</figcaption>
           </figure>
         </div>
       </div>
@@ -105,14 +103,14 @@
       <div class="video-grid">
         <figure class="video-card">
           <div class="video-wrap">
-            <iframe src="https://www.youtube.com/embed/V9OLJkTNAXQ?autoplay=1&mute=1&loop=1&playlist=V9OLJkTNAXQ&rel=0&modestbranding=1" title="Kunstmaler Anders Breiner fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            <iframe id="yt-video-1" src="https://www.youtube.com/embed/V9OLJkTNAXQ?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=V9OLJkTNAXQ&rel=0&modestbranding=1" title="Kunstmaler Anders Breiner fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
             <button class="video-play" type="button" aria-label="Afspil video">&#9654;</button>
           </div>
           <figcaption>Kunstmaler Anders Breiner</figcaption>
         </figure>
         <figure class="video-card">
           <div class="video-wrap">
-            <iframe src="https://www.youtube.com/embed/1p6EnrWkwxo?autoplay=1&mute=1&loop=1&playlist=1p6EnrWkwxo&rel=0&modestbranding=1" title="Musiker Johannes Gissel fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            <iframe id="yt-video-2" src="https://www.youtube.com/embed/1p6EnrWkwxo?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=1p6EnrWkwxo&rel=0&modestbranding=1" title="Musiker Johannes Gissel fortæller" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
             <button class="video-play" type="button" aria-label="Afspil video">&#9654;</button>
           </div>
           <figcaption>Musiker Johannes Gissel</figcaption>
@@ -124,10 +122,10 @@
 
   <section class="section tone-a" id="booking">
     <div class="wrap">
-      <h2>Book en afklaringssamtale</h2>
+      <h2>Book en afklarings-samtale</h2>
       <div class="booking-grid">
         <div class="booking-text">
-          <p><strong>En afklarende samtale er en mulighed for, at vi sammen kan undersøge et muligt samarbejde.</strong></p>
+          <p><strong>En afklarings-samtale er en mulighed for, at vi sammen kan undersøge et muligt samarbejde.</strong></p>
           <p>Vi sporer os ind på hinanden og på, hvad der udfordrer din kreativitet, dit kreative arbejdsliv eller hvordan du har det med det, du laver.</p>
           <p>Samtalen kan også bruges til at undersøge, om der er basis for, at vi samarbejder om et konkret projekt eller en ydelse.</p>
           <p>Samtalen er gratis, og du er ikke forpligtet til at indgå et samarbejde efter samtalen.</p>

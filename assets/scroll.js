@@ -25,3 +25,22 @@ document.querySelectorAll('.video-play').forEach(function (btn) {
     btn.style.display = 'none';
   });
 });
+
+var ytTag = document.createElement('script');
+ytTag.src = 'https://www.youtube.com/iframe_api';
+document.head.appendChild(ytTag);
+
+window.onYouTubeIframeAPIReady = function () {
+  document.querySelectorAll('.video-wrap iframe').forEach(function (frame) {
+    if (!frame.id || typeof YT === 'undefined') {
+      return;
+    }
+    new YT.Player(frame.id, {
+      events: {
+        onReady: function (e) {
+          e.target.setPlaybackRate(0.5);
+        }
+      }
+    });
+  });
+};

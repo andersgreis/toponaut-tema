@@ -26,7 +26,6 @@ get_header();
           </div>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-3.jpg" alt="Håndtegnet kort over landskab med flod">
-            <figcaption>Gnistning</figcaption>
           </figure>
         </div>
         <div class="duo-row flip duo-hide-mobile">
@@ -35,7 +34,6 @@ get_header();
           </div>
           <figure class="duo-fig">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over et område">
-            <figcaption>Kortlægning</figcaption>
           </figure>
         </div>
       </div>

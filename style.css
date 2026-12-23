@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.15
+Version: 1.16
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -62,10 +62,6 @@ h3 {
   text-transform: uppercase;
   letter-spacing: 0.03em;
   font-size: 1.1rem;
-}
-
-h1, h2, h3 {
-  text-align: center;
 }
 
 .site-sidebar {
@@ -152,7 +148,6 @@ h1, h2, h3 {
   padding: 6rem 2rem 4rem;
   max-width: 880px;
   margin: 0 auto;
-  text-align: center;
 }
 
 .hero-word {
@@ -177,6 +172,7 @@ h1, h2, h3 {
   text-decoration: none;
   font-family: "Inter", Arial, sans-serif;
   font-weight: 600;
+  font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -285,14 +281,13 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem 3rem;
-  justify-items: center;
+  justify-items: start;
   align-items: center;
-  max-width: 560px;
-  margin: 2rem auto 0;
+  margin-top: 2rem;
 }
 
 .logo-grid img {
-  height: 72px;
+  height: 80px;
   width: auto;
   filter: grayscale(1);
   opacity: 0.7;
@@ -309,7 +304,6 @@ h1, h2, h3 {
   font-size: 1.05rem;
   color: rgba(42, 40, 37, 0.7);
   margin-top: -0.75rem;
-  text-align: center;
 }
 
 .video-grid {
@@ -561,7 +555,7 @@ h1, h2, h3 {
   }
 
   .logo-grid img {
-    height: 52px;
+    height: 60px;
   }
 
   .duo-hide-mobile {
