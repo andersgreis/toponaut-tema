@@ -8,9 +8,10 @@ register_nav_menus(array(
 ));
 
 add_action('wp_enqueue_scripts', function () {
+  $ver = wp_get_theme()->get('Version');
   wp_enqueue_style('toponaut-fonts', 'https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap', array(), null);
-  wp_enqueue_style('toponaut-style', get_stylesheet_uri());
-  wp_enqueue_script('toponaut-scroll', get_template_directory_uri() . '/assets/scroll.js', array(), null, true);
+  wp_enqueue_style('toponaut-style', get_stylesheet_uri(), array(), $ver);
+  wp_enqueue_script('toponaut-scroll', get_template_directory_uri() . '/assets/scroll.js', array(), $ver, true);
 });
 
 add_filter('body_class', function ($classes) {

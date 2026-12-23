@@ -26,21 +26,35 @@ document.querySelectorAll('.video-play').forEach(function (btn) {
   });
 });
 
-var ytTag = document.createElement('script');
-ytTag.src = 'https://www.youtube.com/iframe_api';
-document.head.appendChild(ytTag);
-
-window.onYouTubeIframeAPIReady = function () {
+function toponautInitVideos() {
+  if (typeof YT === 'undefined' || !YT.Player) {
+    return;
+  }
   document.querySelectorAll('.video-wrap iframe').forEach(function (frame) {
-    if (!frame.id || typeof YT === 'undefined') {
+    if (!frame.id) {
       return;
     }
-    new YT.Player(frame.id, {
+    var player = new YT.Player(frame.id, {
       events: {
         onReady: function (e) {
-          e.target.setPlaybackRate(0.5);
+          try { e.target.setPlaybackRate(0.5); } catch (err) {}
+          try { e.target.playVideo(); } catch (err) {}
+        },
+        onStateChange: function (e) {
+          if (e.data === YT.PlayerState.PLAYING) {
+            try { e.target.setPlaybackRate(0.5); } catch (err) {}
+          }
         }
       }
     });
   });
-};
+}
+
+if (window.YT && YT.Player) {
+  toponautInitVideos();
+} else {
+  var ytTag = document.createElement('script');
+  ytTag.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(ytTag);
+  window.onYouTubeIframeAPIReady = toponautInitVideos;
+}
