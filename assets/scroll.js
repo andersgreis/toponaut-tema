@@ -58,3 +58,12 @@ if (window.YT && YT.Player) {
   document.head.appendChild(ytTag);
   window.onYouTubeIframeAPIReady = toponautInitVideos;
 }
+
+var menuToggle = document.querySelector('.menu-toggle');
+var siteNav = document.getElementById('site-nav');
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}

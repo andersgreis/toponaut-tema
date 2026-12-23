@@ -9,7 +9,8 @@
   <aside class="site-sidebar">
     <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>"><?php bloginfo('name'); ?></a>
     <p class="site-tagline"><?php bloginfo('description'); ?></p>
-    <nav class="site-nav">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+    <nav class="site-nav" id="site-nav">
       <?php
       wp_nav_menu(array(
         'theme_location' => 'hovedmenu',
@@ -18,5 +19,6 @@
       ));
       ?>
     </nav>
+    <a class="btn btn-book" href="<?php echo esc_url(home_url('/#booking')); ?>">Book en samtale</a>
   </aside>
   <div class="site-main">
