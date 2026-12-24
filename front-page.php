@@ -36,7 +36,30 @@
     </div>
   </section>
 
-  <section class="section tone-b" id="samarbejdspartnere">
+  <section class="section tone-b" id="ydelser">
+    <div class="wrap">
+      <h2>Det tilbyder vi</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Individuelt forløb</h3>
+          <p>Skræddersyet coachingforløb, hvor vi arbejder i dybden med din egen kreative proces — fra gnistning til færdigt værk.</p>
+          <p><a class="btn" href="#booking">Book en afklarings-samtale</a></p>
+        </div>
+        <div class="card">
+          <h3>Gruppeforløb</h3>
+          <p>Det Tværæstetiske Netværk: fælles udvikling af procesfaglighed på tværs af kunstarter — trygt, faciliteret og fagligt.</p>
+          <p><a class="btn" href="#booking">Book en afklarings-samtale</a></p>
+        </div>
+        <div class="card">
+          <h3>Sparring om projekt</h3>
+          <p>Et skævt blik på et konkret værk eller projekt, der sidder fast — én samtale kan rykke ved blokeringen.</p>
+          <p><a class="btn" href="#booking">Book en afklarings-samtale</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tone-a" id="samarbejdspartnere">
     <div class="wrap">
       <h2>Samarbejds-partnere</h2>
       <div class="logo-grid">
@@ -50,7 +73,7 @@
     </div>
   </section>
 
-  <section class="section tone-a" id="procesfaglighed">
+  <section class="section tone-b" id="procesfaglighed">
     <div class="wrap">
       <?php
       $pf_page = null;
@@ -96,7 +119,7 @@
     </div>
   </section>
 
-  <section class="section tone-b" id="vidnesbyrd">
+  <section class="section tone-a" id="vidnesbyrd">
     <div class="wrap">
       <h2>Vidnesbyrd</h2>
       <p class="section-sub">Hør fra kunstnere, der har samarbejdet med TopoNaut</p>
@@ -117,6 +140,29 @@
         </figure>
       </div>
       <div class="quotes" id="vidnesbyrd-tekster"></div>
+    </div>
+  </section>
+
+  <section class="section tone-b" id="om">
+    <div class="wrap">
+      <h2>Om TopoNaut</h2>
+      <div class="duo">
+        <div class="duo-row">
+          <div class="duo-text">
+            <p><strong>Anders Greis</strong> er cand.mag. i retorik, musikvidenskab og sprogpsykologi, certificeret procesleder og udøvende kunstner.</p>
+            <p>Gennem 20 års rådgivning og coaching af professionelle kunstnere og kreative har Anders specialiseret sig i kreative processer, metoder og facilitering af faglige rum.</p>
+            <p>Procesfaglighed som felt er udviklet gennem netop det arbejde — senest afprøvet i Det Tværæstetiske Netværk på Statens Værksteder for Kunst.</p>
+          </div>
+          <figure class="duo-fig">
+            <img src="https://toponaut.dk/wp-content/uploads/2026/12/kupe_ag_halvtotal-scaled.jpg" alt="Anders Greis">
+          </figure>
+        </div>
+      </div>
+      <div class="photo-strip">
+        <img src="https://toponaut.dk/wp-content/uploads/2026/12/doors_ag-scaled.jpg" alt="Fra værkstedet hos TopoNaut">
+        <img src="https://toponaut.dk/wp-content/uploads/2026/12/kupe_ag_closeup-scaled.jpg" alt="Anders Greis, detalje">
+        <img src="https://toponaut.dk/wp-content/uploads/2026/12/stol1-scaled.jpg" alt="Fra værkstedet hos TopoNaut">
+      </div>
     </div>
   </section>
 

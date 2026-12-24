@@ -10,7 +10,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
    - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
 ## Smutvej 2 — manuel upload af zip
-1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.19.zip`).
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.20.zip`).
 2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
 3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
 
@@ -30,6 +30,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
   - Hjem → `/`
   - Book en samtale → `/#booking`
   - Procesfaglighed → `/#procesfaglighed`
+  - Om → `/#om`
   - Kontakt → `/#kontakt`
 - **Procesfaglighed-teksten redigeres i WP**: opret en side med titlen **Procesfaglighed** — sektionen på forsiden henter automatisk teksten fra den side (*Sider → Procesfaglighed → rediger*)
 - **Kontakt-sektionen** (`#kontakt`) på forsiden sender beskeder via WP-mail til anders@toponaut.dk OG anders@kunstnercoaching.dk. Hvis mails ikke når frem, installer plugin'et **WP Mail SMTP**

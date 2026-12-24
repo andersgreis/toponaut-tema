@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.19
+Version: 1.20
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -385,6 +385,39 @@ h3 {
   background: rgba(255, 255, 255, 0.5);
 }
 
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  border: 1px solid rgba(42, 40, 37, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.photo-strip img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
 .booking-grid {
   display: grid;
   grid-template-columns: 2fr 3fr;
@@ -445,6 +478,27 @@ h3 {
   color: var(--ink);
   border-top: 1px solid rgba(42, 40, 37, 0.15);
   padding: 3rem 0;
+}
+
+.footer-nav ul {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer-nav a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.footer-nav a:hover {
+  color: var(--teal);
 }
 
 @media (max-width: 860px) {
@@ -595,6 +649,14 @@ h3 {
 
   .video-grid {
     grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-strip img {
+    height: 120px;
   }
 
   .logo-grid {
