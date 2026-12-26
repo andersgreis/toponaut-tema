@@ -21,27 +21,6 @@
           <h3>Kunstnere og grupper</h3>
           <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-1-kunstneren.png" alt="Kunstner set fra ryggen foran et konturlandskab">
           <p>Få overblik over den kunstneriske proces fra idé til færdigt værk — og navigér uden om blokeringer.</p>
-        </div>
-        <div class="persona">
-          <h3>Professionelle kreative</h3>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-2-professionelle-kreative.png" alt="Professionel kreativ set fra ryggen foran et konturlandskab">
-          <p>Skab struktur i kreative projekter, så du kan arbejde målrettet uden at brænde ud.</p>
-        </div>
-        <div class="persona">
-          <h3>Ledere af kreative</h3>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-3-lederen-af-kreative.png" alt="Leder af kreative set fra ryggen foran et konturlandskab">
-          <p>Styrk dit teams kreative processer med en fælles model for navigation og innovation.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section tone-b" id="ydelser">
-    <div class="wrap">
-      <h2>Det tilbyder vi</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Kunstnere og grupper</h3>
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Individuelle udviklingsforløb" data-text="Et skræddersyet forløb, hvor vi arbejder med din kreative proces fra gnistning til færdigt værk — dine mål, dine blokeringer, dit tempo.">Individuelle udviklingsforløb</a></li>
             <li><a href="#" class="ydelse-link" data-title="Netværk" data-text="TopoNaut faciliterer flere netværk for kunstnere — bl.a. Det Tværæstetiske Netværk på tværs af kunstarter og netværk om at komme i mål med sit værk. Skriv for at høre nærmere om det enkelte netværk.">Netværk</a></li>
@@ -49,15 +28,19 @@
             <li><a href="#" class="ydelse-link" data-title="Udvikling for bands, ensembler, grupper mv." data-text="For bands, ensembler og andre kunstneriske fællesskaber, der vil styrke samarbejdet og den fælles kreative proces.">Udvikling for bands, ensembler, grupper mv.</a></li>
           </ul>
         </div>
-        <div class="card">
+        <div class="persona">
           <h3>Professionelle kreative</h3>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-2-professionelle-kreative.png" alt="Professionel kreativ set fra ryggen foran et konturlandskab">
+          <p>Skab struktur i kreative projekter, så du kan arbejde målrettet uden at brænde ud.</p>
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Afklaring af procesfaglighed" data-text="Kortlægning af, hvordan du arbejder kreativt: intuition, intention, valg, tvivl og blokeringer — og hvad der rykker.">Afklaring af procesfaglighed</a></li>
             <li><a href="#" class="ydelse-link" data-title="Personlige faglige udviklingsforløb" data-text="Individuelt forløb rettet mod din faglige praksis og dit kreative arbejdsliv — struktur uden at gå på kompromis med det skabende.">Personlige faglige udviklingsforløb</a></li>
           </ul>
         </div>
-        <div class="card">
+        <div class="persona">
           <h3>Ledere af kreative</h3>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-3-lederen-af-kreative.png" alt="Leder af kreative set fra ryggen foran et konturlandskab">
+          <p>Styrk dit teams kreative processer med en fælles model for navigation og innovation.</p>
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Netværk for ledere af kreative" data-text="Fællesskab for ledere, der har kreative medarbejdere — sparring, videndeling og et fælles sprog om at lede kreativt.">Netværk for ledere af kreative</a></li>
             <li><a href="#" class="ydelse-link" data-title="Procesfaglighed som ledelsesmetode" data-text="Når medarbejdergruppen er kreativ: procesfaglighed som metode til at forstå og lede kreative processer.">Procesfaglighed som ledelsesmetode</a></li>
@@ -69,7 +52,7 @@
     </div>
   </section>
 
-  <section class="section tone-a" id="samarbejdspartnere">
+  <section class="section tone-b" id="samarbejdspartnere">
     <div class="wrap">
       <h2>Samarbejds-partnere</h2>
       <div class="logo-grid">
@@ -83,7 +66,7 @@
     </div>
   </section>
 
-  <section class="section tone-b" id="procesfaglighed">
+  <section class="section tone-a" id="procesfaglighed">
     <div class="wrap">
       <?php
       $pf_page = null;
@@ -129,7 +112,7 @@
     </div>
   </section>
 
-  <section class="section tone-a" id="vidnesbyrd">
+  <section class="section tone-b" id="vidnesbyrd">
     <div class="wrap">
       <h2>Vidnesbyrd</h2>
       <p class="section-sub">Hør fra kunstnere, der har samarbejdet med TopoNaut</p>
@@ -153,7 +136,7 @@
     </div>
   </section>
 
-  <section class="section tone-b" id="om">
+  <section class="section tone-a" id="om">
     <div class="wrap">
       <h2>Om TopoNaut</h2>
       <div class="duo">
@@ -171,7 +154,7 @@
     </div>
   </section>
 
-  <section class="section tone-a" id="booking">
+  <section class="section tone-b" id="booking">
     <div class="wrap">
       <h2>Book en afklarings-samtale</h2>
       <div class="booking-grid">
@@ -188,7 +171,7 @@
     </div>
   </section>
 
-  <section class="section tone-b" id="kontakt">
+  <section class="section tone-a" id="kontakt">
     <div class="wrap">
       <h2>Kontakt</h2>
       <p>Skriv en besked her — så vender jeg tilbage hurtigst muligt.</p>
