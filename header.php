@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php wp_head(); ?>
 </head>
-<body <?php body_class(); ?>>
+<body id="top" <?php body_class(); ?>>
   <aside class="site-sidebar">
     <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>"><?php
       $toponaut_letters = '';

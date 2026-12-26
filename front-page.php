@@ -20,36 +20,37 @@
         <div class="persona">
           <h3>Kunstnere &amp; grupper</h3>
           <p>Få overblik over den kunstneriske proces fra idé til færdigt værk - og navigér uden om blokeringer.</p>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-1-kunstneren.png" alt="Kunstner set fra ryggen foran et konturlandskab">
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Individuelle udviklingsforløb" data-text="Et skræddersyet forløb, hvor vi arbejder med din kreative proces fra gnistning til færdigt værk - dine mål, dine blokeringer, dit tempo.">Individuelle udviklingsforløb</a></li>
             <li><a href="#" class="ydelse-link" data-title="Netværk" data-text="TopoNaut faciliterer flere netværk for kunstnere - bl.a. Det Tværæstetiske Netværk på tværs af kunstarter og netværk om at komme i mål med sit værk. Skriv for at høre nærmere om det enkelte netværk.">Netværk</a></li>
             <li><a href="#" class="ydelse-link" data-title="Projektsparring" data-text="Et skævt blik på et konkret projekt eller værk, der sidder fast - én samtale kan rykke ved blokeringen.">Projektsparring</a></li>
             <li><a href="#" class="ydelse-link" data-title="Udvikling for bands, ensembler, grupper mv." data-text="For bands, ensembler og andre kunstneriske fællesskaber, der vil styrke samarbejdet og den fælles kreative proces.">Udvikling for bands, ensembler, grupper mv.</a></li>
           </ul>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-1-kunstneren.png" alt="Kunstner set fra ryggen foran et konturlandskab">
         </div>
         <div class="persona">
           <h3>Professionelle kreative</h3>
           <p>Skab struktur i kreative projekter, så du kan arbejde målrettet uden at brænde ud.</p>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-2-professionelle-kreative.png" alt="Professionel kreativ set fra ryggen foran et konturlandskab">
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Afklaring af procesfaglighed" data-text="Kortlægning af, hvordan du arbejder kreativt: intuition, intention, valg, tvivl og blokeringer - og hvad der rykker.">Afklaring af procesfaglighed</a></li>
             <li><a href="#" class="ydelse-link" data-title="Personlige faglige udviklingsforløb" data-text="Individuelt forløb rettet mod din faglige praksis og dit kreative arbejdsliv - struktur uden at gå på kompromis med det skabende.">Personlige faglige udviklingsforløb</a></li>
           </ul>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-2-professionelle-kreative.png" alt="Professionel kreativ set fra ryggen foran et konturlandskab">
         </div>
         <div class="persona">
           <h3>Ledere af kreative</h3>
           <p>Styrk dit teams kreative processer med en fælles model for navigation og innovation.</p>
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-3-lederen-af-kreative.png" alt="Leder af kreative set fra ryggen foran et konturlandskab">
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Netværk for ledere af kreative" data-text="Fællesskab for ledere, der har kreative medarbejdere - sparring, videndeling og et fælles sprog om at lede kreativt.">Netværk for ledere af kreative</a></li>
             <li><a href="#" class="ydelse-link" data-title="Procesfaglighed som ledelsesmetode" data-text="Når medarbejdergruppen er kreativ: procesfaglighed som metode til at forstå og lede kreative processer.">Procesfaglighed som ledelsesmetode</a></li>
             <li><a href="#" class="ydelse-link" data-title="Individuelle udviklingsforløb for ledere" data-text="Skræddersyet forløb til ledere af kreative teams - fra afklaring af egen ledelsesstil til konkrete værktøjer i hverdagen.">Individuelle udviklingsforløb for ledere</a></li>
           </ul>
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/vandrer-3-lederen-af-kreative.png" alt="Leder af kreative set fra ryggen foran et konturlandskab">
         </div>
       </div>
       <p class="cards-cta"><a class="btn" href="#booking">Book en afklarings-samtale</a></p>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-b" id="samarbejdspartnere">
@@ -64,6 +65,7 @@
         <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-8.png" alt="KODA Kultur">
       </div>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-a" id="procesfaglighed">
@@ -110,6 +112,7 @@
         </div>
       </div>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-b" id="vidnesbyrd">
@@ -134,6 +137,7 @@
       </div>
       <div class="quotes" id="vidnesbyrd-tekster"></div>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-a" id="om">
@@ -152,6 +156,7 @@
         </div>
       </div>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-b" id="booking">
@@ -169,6 +174,7 @@
         </div>
       </div>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
   <section class="section tone-a" id="kontakt">
@@ -187,6 +193,7 @@
         <p><button class="btn" type="submit">Send besked</button></p>
       </form>
     </div>
+    <a class="to-top" href="#top">Til toppen &uarr;</a>
   </section>
 
 <?php get_footer(); ?>
