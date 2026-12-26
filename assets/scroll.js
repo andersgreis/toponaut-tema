@@ -1,20 +1,22 @@
 document.documentElement.classList.add('js');
 
-function toponautScroll() {
-  var logo = document.querySelector('.site-logo');
-  if (!logo) {
-    return;
-  }
-  if (window.scrollY > window.innerHeight * 0.55) {
-    logo.classList.add('scrolled');
-  } else {
-    logo.classList.remove('scrolled');
-  }
+var heroWord = document.querySelector('.hero-word');
+if (heroWord && 'IntersectionObserver' in window) {
+  var heroObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      document.body.classList.toggle('past-hero', !entry.isIntersecting);
+    });
+  });
+  heroObserver.observe(heroWord);
+} else if (heroWord) {
+  var checkHero = function () {
+    var rect = heroWord.getBoundingClientRect();
+    document.body.classList.toggle('past-hero', rect.bottom < 0);
+  };
+  window.addEventListener('scroll', checkHero, { passive: true });
+  window.addEventListener('resize', checkHero);
+  checkHero();
 }
-
-window.addEventListener('scroll', toponautScroll, { passive: true });
-window.addEventListener('resize', toponautScroll);
-toponautScroll();
 
 document.querySelectorAll('.video-play').forEach(function (btn) {
   btn.addEventListener('click', function () {
