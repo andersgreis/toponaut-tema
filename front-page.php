@@ -39,17 +39,14 @@
   <section class="section tone-b" id="ydelser">
     <div class="wrap">
       <h2>Det tilbyder vi</h2>
-      <p class="section-sub">Find din målgruppe — klik på en ydelse for at læse mere.</p>
       <div class="cards">
         <div class="card">
           <h3>Kunstnere og grupper</h3>
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Individuelle udviklingsforløb" data-text="Et skræddersyet forløb, hvor vi arbejder med din kreative proces fra gnistning til færdigt værk — dine mål, dine blokeringer, dit tempo.">Individuelle udviklingsforløb</a></li>
-            <li><a href="#" class="ydelse-link" data-title="Det Tværæstetiske Netværk" data-text="Gruppeforløb på tværs af kunstarter, hvor kunstnere udvikler deres procesfaglighed sammen i et trygt, faciliteret fællesskab.">Det Tværæstetiske Netværk</a></li>
-            <li><a href="#" class="ydelse-link" data-title="Netværk om at komme i mål med sit værk" data-text="Netværksgruppe målrettet kunstnere, der vil færdiggøre et konkret værk — med sparring og forpligtende fællesskab undervejs.">Netværk: Komme i mål med sit værk</a></li>
-            <li><a href="#" class="ydelse-link" data-title="Øvrige netværksideer" data-text="Forskellige netværksformater målrettet kunstneres behov — skriv og hør nærmere om mulighederne.">Øvrige netværksideer</a></li>
+            <li><a href="#" class="ydelse-link" data-title="Netværk" data-text="TopoNaut faciliterer flere netværk for kunstnere — bl.a. Det Tværæstetiske Netværk på tværs af kunstarter og netværk om at komme i mål med sit værk. Skriv for at høre nærmere om det enkelte netværk.">Netværk</a></li>
             <li><a href="#" class="ydelse-link" data-title="Projektsparring" data-text="Et skævt blik på et konkret projekt eller værk, der sidder fast — én samtale kan rykke ved blokeringen.">Projektsparring</a></li>
-            <li><a href="#" class="ydelse-link" data-title="Udvikling af kunstneriske fællesskaber" data-text="For bands, ensembler og andre kunstneriske fællesskaber, der vil styrke samarbejdet og den fælles kreative proces.">Udvikling af kunstneriske fællesskaber</a></li>
+            <li><a href="#" class="ydelse-link" data-title="Udvikling for bands, ensembler, grupper mv." data-text="For bands, ensembler og andre kunstneriske fællesskaber, der vil styrke samarbejdet og den fælles kreative proces.">Udvikling for bands, ensembler, grupper mv.</a></li>
           </ul>
         </div>
         <div class="card">
@@ -57,14 +54,13 @@
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Afklaring af procesfaglighed" data-text="Kortlægning af, hvordan du arbejder kreativt: intuition, intention, valg, tvivl og blokeringer — og hvad der rykker.">Afklaring af procesfaglighed</a></li>
             <li><a href="#" class="ydelse-link" data-title="Personlige faglige udviklingsforløb" data-text="Individuelt forløb rettet mod din faglige praksis og dit kreative arbejdsliv — struktur uden at gå på kompromis med det skabende.">Personlige faglige udviklingsforløb</a></li>
-            <li><span class="ydelse-soon">Flere ydelser på vej</span></li>
           </ul>
         </div>
         <div class="card">
           <h3>Ledere af kreative</h3>
           <ul class="ydelse-list">
             <li><a href="#" class="ydelse-link" data-title="Netværk for ledere af kreative" data-text="Fællesskab for ledere, der har kreative medarbejdere — sparring, videndeling og et fælles sprog om at lede kreativt.">Netværk for ledere af kreative</a></li>
-            <li><a href="#" class="ydelse-link" data-title="Procesfaglighed som ledelsesfagligt udgangspunkt" data-text="Når medarbejdergruppen er kreativ: procesfaglighed som grundlag for at forstå og lede kreative processer.">Procesfaglighed som ledelsesudgangspunkt</a></li>
+            <li><a href="#" class="ydelse-link" data-title="Procesfaglighed som ledelsesmetode" data-text="Når medarbejdergruppen er kreativ: procesfaglighed som metode til at forstå og lede kreative processer.">Procesfaglighed som ledelsesmetode</a></li>
             <li><a href="#" class="ydelse-link" data-title="Individuelle udviklingsforløb for ledere" data-text="Skræddersyet forløb til ledere af kreative teams — fra afklaring af egen ledelsesstil til konkrete værktøjer i hverdagen.">Individuelle udviklingsforløb for ledere</a></li>
           </ul>
         </div>
