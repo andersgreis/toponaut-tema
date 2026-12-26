@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.22
+Version: 1.23
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -390,6 +390,84 @@ h3 {
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
   margin-top: 2rem;
+}
+
+.cards-cta {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.ydelse-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ydelse-list li {
+  margin-bottom: 0.6rem;
+}
+
+.ydelse-list a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ydelse-list a:hover {
+  color: var(--ink);
+}
+
+.ydelse-soon {
+  color: rgba(42, 40, 37, 0.5);
+  font-style: italic;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(42, 40, 37, 0.45);
+}
+
+.modal-panel {
+  position: relative;
+  background: var(--paper);
+  width: calc(100% - 2rem);
+  max-width: 560px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 16px 48px rgba(42, 40, 37, 0.3);
+}
+
+.modal-panel h3 {
+  margin-top: 0;
+  text-align: left;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  background: none;
+  border: 0;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--ink);
 }
 
 .card {

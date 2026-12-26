@@ -59,6 +59,37 @@ if (window.YT && YT.Player) {
   window.onYouTubeIframeAPIReady = toponautInitVideos;
 }
 
+var ydelseModal = document.getElementById('ydelse-modal');
+if (ydelseModal) {
+  var modalTitle = document.getElementById('modal-title');
+  var modalBody = document.getElementById('modal-body');
+  var modalBook = document.getElementById('modal-book');
+  function closeModal() {
+    ydelseModal.hidden = true;
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.ydelse-link').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      modalTitle.textContent = link.getAttribute('data-title') || '';
+      modalBody.textContent = link.getAttribute('data-text') || '';
+      ydelseModal.hidden = false;
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  ydelseModal.querySelectorAll('[data-close]').forEach(function (el) {
+    el.addEventListener('click', closeModal);
+  });
+  if (modalBook) {
+    modalBook.addEventListener('click', closeModal);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !ydelseModal.hidden) {
+      closeModal();
+    }
+  });
+}
+
 var menuToggle = document.querySelector('.menu-toggle');
 var siteNav = document.getElementById('site-nav');
 if (menuToggle && siteNav) {
