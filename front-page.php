@@ -50,7 +50,7 @@
       </div>
       <p class="cards-cta"><a class="btn" href="#booking">Book en afklarings-samtale</a></p>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-b" id="samarbejdspartnere">
@@ -65,7 +65,7 @@
         <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-8.png" alt="KODA Kultur">
       </div>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-a" id="procesfaglighed">
@@ -86,14 +86,14 @@
       else :
       ?>
       <h2>Procesfaglighed</h2>
-      <h3>Kunsten fødes af en proces - og processen er også kunst</h3>
-      <p>De fleste samtaler om kunst handler om materialer og håndværk - sjældent om det, der ligger før: processen.Procesfaglighed er evnen til at navigere i det kreative maskinrum: den ofte usynlige del af det kunstneriske arbejde, der ligger mellem den indledende impuls og det færdige værk.</p>
+      <h3>Kunsten kommer af en proces - og processen er også kunst</h3>
+      <p>Samtalerne om kunst kommer nemt til at handle om materialer og håndværk. Samtalerne om selve processen er mere sjældne. Procesfaglighed er evnen til at navigere i det kreative maskinrum; den ofte usynlige del af det kunstneriske arbejde, der udgør vejen fra den indledende impuls til det færdige værk.</p>
       <?php endif; ?>
       <div class="duo">
         <div class="duo-row">
           <?php if (!$pf_page) : ?>
           <div class="duo-text">
-            <p>Det handler ikke om teknik, men om det fælles grundstof, alle kreative deler: evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer. At kende sine egne mønstre - og skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
+            <p>Procesfaglighed handler om det fælles grundstof, alle kreative deler; evnen til at arbejde med intuition, intention, tvivl, valg og blokeringer. At kende sine egne mønstre, at vandre hjemmevant og nysgerrigt rundt i det landskab, der udgør éns egen praksis. Det handler om at skabe de bedste omstændigheder for at omsætte en idé til et færdigt værk.</p>
           </div>
           <?php endif; ?>
           <figure class="duo-fig">
@@ -101,18 +101,13 @@
           </figure>
         </div>
         <div class="duo-row flip duo-hide-mobile">
-          <?php if (!$pf_page) : ?>
-          <div class="duo-text">
-            <p>Procesfaglighed giver et nyt sprog for den kreative proces. Det styrker handlekraften og gør det kreative arbejdsliv mere bæredygtigt. Vi arbejder med topografi og navigation som billede på det hele: sammen kortlægger vi, hvor du er i din proces - og hvilken vej der fører videre.</p>
-          </div>
-          <?php endif; ?>
-          <figure class="duo-fig">
+          <figure class="duo-fig duo-solo">
             <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/map-4.jpg" alt="Topografisk kort over et område">
           </figure>
         </div>
       </div>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-b" id="vidnesbyrd">
@@ -137,26 +132,19 @@
       </div>
       <div class="quotes" id="vidnesbyrd-tekster"></div>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-a" id="om">
     <div class="wrap">
       <h2>Om TopoNaut</h2>
-      <div class="duo">
-        <div class="duo-row">
-          <div class="duo-text">
-            <p><strong>TopoNaut</strong> er et rådgivnings- og faciliteringshus, der arbejder med det, der sker før det færdige værk: den kreative proces. Vi udvikler og praktiserer procesfaglighed - sammen med kunstnere, kreative teams og ledere kortlægger vi, hvor du er, og hvilken vej der fører videre.</p>
-            <p>Bag TopoNaut står <strong>Anders Greis</strong>: cand.mag. i retorik, musikvidenskab og sprogpsykologi, certificeret procesleder og udøvende kunstner - med 20 års erfaring med rådgivning af professionelle kunstnere og kreative.</p>
-            <p>Procesfaglighed som felt er udviklet gennem netop det arbejde - senest afprøvet i Det Tværæstetiske Netværk på Statens Værksteder for Kunst.</p>
-          </div>
-          <figure class="duo-fig">
-            <img src="https://toponaut.dk/wp-content/uploads/2026/12/kupe_ag_halvtotal-scaled.jpg" alt="Anders Greis">
-          </figure>
-        </div>
+      <div class="article">
+        <img class="article-img" src="https://toponaut.dk/wp-content/uploads/2026/12/kupe_ag_halvtotal-scaled.jpg" alt="Anders Greis">
+        <p>TopoNaut er et rådgivnings- og faciliteringshus, der arbejder med det, der sker før det færdige værk: den kreative proces. TopoNaut udvikler og praktiserer procesfaglighed. Sammen med kunstnere, kreative teams og ledere af kreative kortlægger vi, hvor du er, og hvilke veje der fører videre.</p>
+        <p>Bag TopoNaut står Anders Greis, som har over 20 års erfaring med at rådgive, udvikle og støtte kunstnere og andre professionelle i de kreative fag. Anders er cand.mag. i retorik, musikvidenskab og sprogpsykologi, certificeret procesleder og udøvende kunstner.</p>
       </div>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-b" id="booking">
@@ -165,7 +153,7 @@
       <div class="booking-grid">
         <div class="booking-text">
           <p><strong>En afklarings-samtale er en mulighed for, at vi sammen kan undersøge et muligt samarbejde.</strong></p>
-          <p>Vi sporer os ind på hinanden og på, hvad der udfordrer din kreativitet, dit kreative arbejdsliv eller hvordan du har det med det, du laver.</p>
+          <p>Vi sporer os ind på hinanden og på, hvad der udfordrer dig - om du er kunstner, professionel kreativ eller leder af kreative - og hvilken af vores ydelser der passer bedst.</p>
           <p>Samtalen kan også bruges til at undersøge, om der er basis for, at vi samarbejder om et konkret projekt eller en ydelse.</p>
           <p>Samtalen er gratis, og du er ikke forpligtet til at indgå et samarbejde efter samtalen.</p>
         </div>
@@ -174,7 +162,7 @@
         </div>
       </div>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
   <section class="section tone-a" id="kontakt">
@@ -193,7 +181,7 @@
         <p><button class="btn" type="submit">Send besked</button></p>
       </form>
     </div>
-    <a class="to-top" href="#top">Til toppen &uarr;</a>
+    <a class="to-top" href="#top">&uarr;</a>
   </section>
 
 <?php get_footer(); ?>

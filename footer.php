@@ -1,7 +1,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p><strong><?php bloginfo('name'); ?></strong></p>
-      <p><a href="mailto:anders@toponaut.dk">anders@toponaut.dk</a> &middot; +45 5048 0987</p>
+      <p><a href="mailto:kontakt@toponaut.dk">kontakt@toponaut.dk</a> &middot; +45 5048 0987</p>
       <nav class="footer-nav">
         <?php
         wp_nav_menu(array(
