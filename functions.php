@@ -31,6 +31,19 @@ add_filter('template_include', function ($template) {
   return $template;
 });
 
+// Omskriv gamle kunstnercoaching.dk-billed-URL'er i indhold til temaets assets/wunderkammer/
+add_filter('the_content', function ($content) {
+  $theme_uri = get_template_directory_uri();
+  return preg_replace_callback(
+    '#https://kunstnercoaching\.dk/wp-content/uploads/\d{4}/\d{2}/([^"\'\s<>]+)#',
+    function ($m) use ($theme_uri) {
+      $file = preg_replace('/-\d+x\d+(?=\.[a-zA-Z0-9]+$)/', '', $m[1]); // fjern -WxH-størrelsessuffiks
+      return $theme_uri . '/assets/wunderkammer/' . rawurlencode(basename($file));
+    },
+    $content
+  );
+}, 20);
+
 add_action('wp_enqueue_scripts', function () {
   $ver = wp_get_theme()->get('Version');
   wp_enqueue_style('toponaut-fonts', 'https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap', array(), null);
