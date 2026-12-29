@@ -31,14 +31,15 @@ add_filter('template_include', function ($template) {
   return $template;
 });
 
-// Omskriv gamle kunstnercoaching.dk-billed-URL'er i indhold til temaets assets/wunderkammer/
+// Omskriv gamle kunstnercoaching.dk-billed-URL'er i indhold til repo-hostede filer
+// (filer ligger i assets/wunderkammer/ i repoet, serveret via raw.githubusercontent - uden for tema-zip'en)
 add_filter('the_content', function ($content) {
-  $theme_uri = get_template_directory_uri();
+  $base = 'https://raw.githubusercontent.com/andersgreis/toponaut-tema/main/assets/wunderkammer/';
   return preg_replace_callback(
     '#https://kunstnercoaching\.dk/wp-content/uploads/\d{4}/\d{2}/([^"\'\s<>]+)#',
-    function ($m) use ($theme_uri) {
-      $file = preg_replace('/-\d+x\d+(?=\.[a-zA-Z0-9]+$)/', '', $m[1]); // fjern -WxH-størrelsessuffiks
-      return $theme_uri . '/assets/wunderkammer/' . rawurlencode(basename($file));
+    function ($m) use ($base) {
+      $file = preg_replace('/(-\d+x\d+|-scaled)+(?=\.[a-zA-Z0-9]+$)/', '', $m[1]); // fjern -WxH / -scaled-suffiks
+      return $base . rawurlencode(basename($file));
     },
     $content
   );
