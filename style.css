@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.32
+Version: 1.33
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -131,6 +131,42 @@ h3 {
 .menu-toggle,
 .btn-book {
   display: none;
+}
+
+@media (min-width: 861px) {
+  .site-nav li {
+    position: relative;
+  }
+
+  .site-nav .sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 240px;
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+    background: var(--paper);
+    border: 1px solid rgba(42, 40, 37, 0.15);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(42, 40, 37, 0.12);
+    z-index: 30;
+  }
+
+  .site-nav li:hover > .sub-menu,
+  .site-nav li:focus-within > .sub-menu {
+    display: block;
+  }
+
+  .site-nav .sub-menu a {
+    display: block;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    text-transform: none;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
 }
 
 .site-main {
@@ -747,6 +783,22 @@ html {
 
   body.forside.past-hero .site-logo {
     transform: translateX(0);
+  }
+
+  .site-nav .sub-menu {
+    position: static;
+    display: block;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    min-width: 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+  }
+
+  .site-nav .sub-menu a {
+    font-size: 0.9rem;
+    text-transform: none;
+    letter-spacing: 0.02em;
   }
 
   h2 {

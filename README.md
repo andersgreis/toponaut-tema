@@ -10,7 +10,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
    - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
 ## Smutvej 2 — manuel upload af zip
-1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.32.zip`).
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.33.zip`).
 2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
 3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
 
@@ -34,6 +34,19 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
   - Kontakt → `/#kontakt`
 - **Procesfaglighed-teksten redigeres i WP**: opret en side med titlen **Procesfaglighed** — sektionen på forsiden henter automatisk teksten fra den side (*Sider → Procesfaglighed → rediger*)
 - **Kontakt-sektionen** (`#kontakt`) på forsiden sender beskeder via WP-mail til anders@toponaut.dk OG anders@kunstnercoaching.dk. Hvis mails ikke når frem, installer plugin'et **WP Mail SMTP**
+
+## Undersider: Det Tværæstetiske Netværk
+
+Opret følgende sider under **Sider → Tilføj ny**:
+
+1. **Det Tværæstetiske Netværk** (slug: `det-tvaeraestetiske-netvaerk`) — vælg skabelon **"Tværæstetisk Netværk"**. Indeholder beskrivelse + tilmeldingsknap + mailingliste (Brevo-formular i `brevo-mailingliste.html`).
+2. **Wunderkammer 2026** — publiceret, **adgangskode: `procesomproces`** (feltet "Adgangskode" på siden).
+3. **Wunderkammer 2027** — **kladde** (publiceres senere), samme adgangskode.
+4. **Internt - organisationer** — adgangskode: `Processen`.
+
+**Menu:** I *Udseende → Menuer (hovedmenu)* opret overordnet punkt **"Tværæstetiske Netværk"** → `/det-tvaeraestetiske-netvaerk/`, og læg de tre undersider ind som underpunkter. På desktop vises de som vandret rullegardin; på mobil som underpunkter i burgermenuen.
+
+**Mailingliste:** Opret formular i Brevo (liste: "Tilmelding åbner") og læg embed-koden i `brevo-mailingliste.html` i temaet.
 
 ## Nye sektioner (v1.11)
 - Sektionerne skifter nu mellem to halvtransparente nuancer (`.tone-a` hvid 42%, `.tone-b` tyrkis 6%) — baggrundsbilledet skinner igennem.
