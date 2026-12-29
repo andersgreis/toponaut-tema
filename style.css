@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.39
+Version: 1.40
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -923,4 +923,52 @@ html {
   .hero {
     padding: 3rem 1.5rem 2rem;
   }
+}
+
+/* WordPress adgangskode-formular (beskyttede sider/indlæg) */
+.post-password-form {
+  max-width: 420px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(42, 40, 37, 0.2);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.post-password-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.post-password-form input[type="password"] {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid rgba(42, 40, 37, 0.3);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.7);
+  font: inherit;
+  margin-bottom: 1rem;
+}
+
+.post-password-form input[type="submit"] {
+  background: var(--ink);
+  color: var(--paper);
+  border: 0;
+  border-radius: 8px;
+  padding: 0.8rem 1.6rem;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.post-password-form input[type="submit"]:hover {
+  background: var(--teal);
 }
