@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 
   <section class="hero">
-    <h1 class="hero-word"><?php bloginfo('name'); ?></h1>
+    <h1 class="hero-word">Topo<br class="hero-br">Naut</h1>
     <p class="hero-claim"><?php bloginfo('description'); ?></p>
     <?php while (have_posts()) : the_post(); ?>
       <?php if (is_page()) : ?>

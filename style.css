@@ -1,7 +1,7 @@
 /*
 Theme Name: TopoNaut
 Description: Tema til TopoNaut — venstre-menu, topografisk baggrund, stort ord på forsiden
-Version: 1.35
+Version: 1.36
 Author: TopoNaut
 GitHub Theme URI: https://github.com/andersgreis/toponaut-tema
 GitHub Branch: main
@@ -187,6 +187,7 @@ h3 {
   padding: 6rem 2rem 4rem;
   max-width: 880px;
   margin: 0 auto;
+  text-align: left;
 }
 
 .hero-word {
@@ -194,6 +195,22 @@ h3 {
   line-height: 0.9;
   margin: 0;
   color: var(--ink);
+  text-align: left;
+}
+
+.hero-br {
+  display: none;
+}
+
+@media (min-width: 861px) {
+  .hero-br {
+    display: block;
+  }
+
+  .hero-word {
+    letter-spacing: 0.12em;
+    line-height: 0.95;
+  }
 }
 
 .hero-claim {
