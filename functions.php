@@ -7,6 +7,30 @@ register_nav_menus(array(
   'hovedmenu' => 'Hovedmenu (venstre side)',
 ));
 
+add_action('init', function () {
+  add_rewrite_rule('^hvad-er-tvaeraestetiske-netvaerk/?$', 'index.php?toponaut_netvaerk=1', 'top');
+  $ver = wp_get_theme()->get('Version');
+  if (get_option('toponaut_flushed_ver') !== $ver) {
+    flush_rewrite_rules();
+    update_option('toponaut_flushed_ver', $ver);
+  }
+});
+
+add_filter('query_vars', function ($vars) {
+  $vars[] = 'toponaut_netvaerk';
+  return $vars;
+});
+
+add_filter('template_include', function ($template) {
+  if (get_query_var('toponaut_netvaerk')) {
+    $t = get_template_directory() . '/page-netvaerk-beskrivelse.php';
+    if (file_exists($t)) {
+      return $t;
+    }
+  }
+  return $template;
+});
+
 add_action('wp_enqueue_scripts', function () {
   $ver = wp_get_theme()->get('Version');
   wp_enqueue_style('toponaut-fonts', 'https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap', array(), null);

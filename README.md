@@ -10,7 +10,7 @@ WordPress-tema til **TopoNaut** (offentligt GitHub-repo).
    - Repo'et er offentligt, så der skal ikke bruges login. Hvis du gør det privat senere, skal plugin'en have et token.
 
 ## Smutvej 2 — manuel upload af zip
-1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.40.zip`).
+1. Download nyeste zip i mappen `releases/` (fx `toponaut-v1.41.zip`).
 2. *Udseende → Temaer* → aktivér et andet tema → slet gamle TopoNaut → *Tilføj nyt → Upload tema* → vælg zip → Installer nu → Aktivér.
 3. Hard refresh i browseren: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac).
 
@@ -44,7 +44,12 @@ Opret følgende sider under **Sider → Tilføj ny**:
 3. **Wunderkammer 2027** — **kladde** (publiceres senere), samme adgangskode.
 4. **Internt - organisationer** — adgangskode: `Processen`.
 
-**Menu:** I *Udseende → Menuer (hovedmenu)* opret overordnet punkt **"Tværæstetiske Netværk"** → `/det-tvaeraestetiske-netvaerk/`, og læg de tre undersider ind som underpunkter. På desktop vises de som vandret rullegardin; på mobil som underpunkter i burgermenuen.
+**Menu:** I *Udseende → Menuer (hovedmenu)* opret overordnet punkt **"Tværæstetiske Netværk"** → `/hvad-er-tvaeraestetiske-netvaerk/`, og læg følgende underpunkter ind (brug "Individuelle links" til ankeret):
+- **Få besked om Det Tværæstetiske Netværk** → `https://toponaut.dk/hvad-er-tvaeraestetiske-netvaerk/#tilmelding` (lander direkte på Brevo-formularen)
+- **Wunderkammer 2026** (siden "Wunderkammer")
+- **Login for kunstnerorganisationer** (siden "Det tværæstetiske netværk")
+
+På desktop vises underpunkterne som vandret rullegardin; på mobil som underpunkter i burgermenuen. Bemærk: `/hvad-er-tvaeraestetiske-netvaerk/` er en rewrite-URL bygget ind i temaet (v1.41+) - findes ikke som WP-side.
 
 **Mailingliste:** Opret formular i Brevo (liste: "Tilmelding åbner") og læg embed-koden i `brevo-mailingliste.html` i temaet.
 
