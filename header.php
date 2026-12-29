@@ -9,8 +9,11 @@
   <aside class="site-sidebar">
     <a class="site-logo" href="<?php echo esc_url(home_url('/')); ?>"><?php
       $toponaut_letters = '';
-      foreach (str_split(get_bloginfo('name')) as $toponaut_ch) {
+      foreach (str_split(get_bloginfo('name')) as $toponaut_i => $toponaut_ch) {
         $toponaut_letters .= '<span>' . esc_html($toponaut_ch) . '</span>';
+        if ($toponaut_i === 3) {
+          $toponaut_letters .= '<br class="logo-br">';
+        }
       }
       echo $toponaut_letters;
     ?></a>
