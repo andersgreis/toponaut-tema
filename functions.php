@@ -4,7 +4,7 @@ add_theme_support('post-thumbnails');
 add_theme_support('html5', array('search-form', 'comment-form', 'comment-list', 'gallery', 'caption'));
 
 register_nav_menus(array(
-  'hovedmenu' => 'Hovedmenu (venstre side)',
+  'hovedmenu' => 'Hovedmenu (sidebjælke venstre + footer)',
 ));
 
 add_action('init', function () {
