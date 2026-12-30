@@ -1,3 +1,7 @@
-Procesfaglighed-overblik.pdf
-cropped-51f33046-b4b6-4839-af50-52e7bebed275-removebg-preview.png
-ellen-h.jpg
+Wunderkammer-medier (fra til-import-toponaut.xml, samme logik som tema-filteret i functions.php):
+148/149 daekket i assets/wunderkammer/
+
+Mangler (1):
+  - Procesfaglighed-overblik.pdf
+
+Bemærk: Kun Procesfaglighed-overblik.pdf forventes at mangle - der ligger kun en .docx.
