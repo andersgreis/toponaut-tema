@@ -1,7 +1,4 @@
 Wunderkammer-medier (fra til-import-toponaut.xml, samme logik som tema-filteret i functions.php):
-148/149 daekket i assets/wunderkammer/
+149/149 daekket i assets/wunderkammer/
 
-Mangler (1):
-  - Procesfaglighed-overblik.pdf
-
-Bemærk: Kun Procesfaglighed-overblik.pdf forventes at mangle - der ligger kun en .docx.
+Mangler: ingen - alle mediefiler er paa plads.
